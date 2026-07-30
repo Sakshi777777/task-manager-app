@@ -1,16 +1,101 @@
-# React + Vite
+# 🚀 TaskFlow - Smart Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Task Management Application** built with React.
+It helps users create, manage, search, filter, and track daily tasks with a clean dashboard interface.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✅ Add new tasks
+✅ Edit existing tasks
+✅ Delete tasks
+✅ Mark tasks as completed
+✅ Search tasks instantly
+✅ Filter tasks (All / Completed / Pending)
+✅ Priority management (High / Medium / Low)
+✅ Due date support
+✅ Dark mode
+✅ Data persistence using LocalStorage
+✅ Responsive glassmorphism UI
 
-## React Compiler
+## 🎨 UI Highlights
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 🌌 Modern gradient background
+* 💎 Glassmorphism cards
+* ✨ Smooth hover animations
+* 📱 Mobile responsive design
+* 🌙 Dark theme support
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js
+* JavaScript (ES6+)
+* Tailwind CSS
+* HTML5
+* CSS3
+* LocalStorage
+* Git & GitHub
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── TaskInput.jsx
+│   ├── SearchBar.jsx
+│   ├── FilterButtons.jsx
+│   ├── TaskList.jsx
+│   └── TaskCard.jsx
+│
+├── App.jsx
+└── main.jsx
+```
+
+## 🚀 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/task-manager-app.git
+```
+
+Go to project folder:
+
+```bash
+cd task-manager-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+## 📸 Screenshots
+
+(Add your project screenshots here)
+
+## 🌱 Future Improvements
+
+* 🔔 Toast notifications
+* 📊 Productivity analytics dashboard
+* 🔐 User authentication
+* ☁️ Cloud database integration
+* 📱 PWA support
+
+## 👩‍💻 Author
+
+**Sakshi Bhosale**
+
+AI & Machine Learning Enthusiast | React Developer
+
+---
+
+⭐ If you like this project, consider giving it a star!
