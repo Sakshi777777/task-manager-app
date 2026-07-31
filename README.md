@@ -1,7 +1,8 @@
 # 🚀 TaskFlow - Smart Task Manager
 
-A modern and responsive **Task Management Application** built with React.
-It helps users create, manage, search, filter, and track daily tasks with a clean dashboard interface.
+A modern and responsive **Task Management Application** built with React.js.
+
+TaskFlow helps users create, manage, search, filter, and track daily tasks with a beautiful dashboard interface.
 
 ## ✨ Features
 
@@ -14,16 +15,16 @@ It helps users create, manage, search, filter, and track daily tasks with a clea
 ✅ Priority management (High / Medium / Low)
 ✅ Due date support
 ✅ Dark mode
-✅ Data persistence using LocalStorage
+✅ LocalStorage data persistence
 ✅ Responsive glassmorphism UI
 
 ## 🎨 UI Highlights
 
-* 🌌 Modern gradient background
-* 💎 Glassmorphism cards
-* ✨ Smooth hover animations
-* 📱 Mobile responsive design
-* 🌙 Dark theme support
+* 🌌 Animated gradient background
+* 💎 Glassmorphism design
+* ✨ Smooth animations
+* 📱 Responsive layout
+* 🌙 Dark mode support
 
 ## 🛠️ Tech Stack
 
@@ -37,7 +38,7 @@ It helps users create, manage, search, filter, and track daily tasks with a clea
 
 ## 📂 Project Structure
 
-```
+```text
 src/
 │
 ├── components/
@@ -57,13 +58,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/task-manager-app.git
-```
-
-Go to project folder:
-
-```bash
-cd task-manager-app
+git clone https://github.com/Sakshi777777/task-manager-app.git
 ```
 
 Install dependencies:
@@ -72,7 +67,7 @@ Install dependencies:
 npm install
 ```
 
-Run development server:
+Run project:
 
 ```bash
 npm run dev
@@ -80,21 +75,23 @@ npm run dev
 
 ## 📸 Screenshots
 
-(Add your project screenshots here)
+(Add screenshots after deployment)
 
 ## 🌱 Future Improvements
 
-* 🔔 Toast notifications
-* 📊 Productivity analytics dashboard
-* 🔐 User authentication
-* ☁️ Cloud database integration
-* 📱 PWA support
+* 🔔 Toast Notifications
+* 📊 Productivity Analytics Dashboard
+* 🔐 Authentication System
+* ☁️ Cloud Database Integration
+* 📱 PWA Support
 
 ## 👩‍💻 Author
 
 **Sakshi Bhosale**
 
-AI & Machine Learning Enthusiast | React Developer
+AI & Machine Learning Enthusiast | React Developer | Python Developer
+
+GitHub: **Sakshi777777**
 
 ---
 
